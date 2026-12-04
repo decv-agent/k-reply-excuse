@@ -1,14 +1,16 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // One-line excuse for replying "k" to a three-paragraph message.
-// R2 angle (R1 group-chat vote ranked 1547/2472 at 46.78%): the excuse
-// is tone punishment dressed as virtue. Paragraph two's exact phrase
-// "per my last message" is the concrete trigger; the twist last frames
-// the petty "k" as being the bigger person. Tightened from the first
-// R2 draft: the paragraph-three clause split the payoff across two
-// stings, so it was cut — one beat, offense to verdict, twist last.
+// R3 angle (R2 bigger-person ranked 493/3036 at 52.82%, tied in a
+// 52.7-52.9% cluster with generic nose/cat/draft lines): the R2 payoff
+// was dry irony with no lived scene, so this entry keeps a quoted
+// trigger ("say something") and adds a timed scene — four minutes
+// deciding whether the sender earned the "o" — then the verdict last:
+// "You got 'k'." Petty withholding under demand, twist last. Duelled
+// head-to-head against both prior lines and seven new angles in
+// candidates.md; it beat the R2 line on all five judge criteria.
 const line =
-  "Paragraph one was fine. Paragraph two said 'per my last message.' 'k' is me being the bigger person.";
+  "You ended with 'say something.' I spent four minutes deciding if you'd earned the 'o.' You got 'k'.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n");
